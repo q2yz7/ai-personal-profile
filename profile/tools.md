@@ -7,7 +7,7 @@
 | 项 | 内容 |
 |---|---|
 | 电脑 | Windows 10/11 |
-| 手机 / 平板 | 华为 MatePad 11 (2021) DBY-W09，HarmonyOS 4.2 + Magisk 27.0（已 root） |
+| 手机 / 平板 | 华为 MatePad 11 (2021) DBY-W09，HarmonyOS 4.2 + Magisk 27.0（已 root）；框架 Vector 2.2 + Zygisk Next 1.5.3；InxLocker 1.6 + InstallerX 接管系统安装器 |
 
 ## 常用工具
 
