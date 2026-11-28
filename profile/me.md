@@ -14,12 +14,17 @@
 | 身份 | 学生 |
 | 在做什么 | 暂无固定项目；平时随手折腾 Android 设备和 AI 工具，遇到问题就查、就试 |
 | 语言 / 时区 | 中文 / UTC+8 |
-| 主力设备 | Windows 电脑；华为 MatePad 11 (2021) DBY-W09（HarmonyOS 4.2，已 root） |
+
+## 已有设备
+
+| 设备 | 系统 |
+|---|---|
+| Windows 电脑 | Windows 10/11 |
+| 华为 MatePad 11 (2021) DBY-W09 | HarmonyOS 4.2，已 root |
+| 本机 vivo V2507A | Android 16（SDK 36） |
 
 ## 能自己搞定的
 
-- 手机 / 平板刷机、root、模块排错（Magisk、LSPosed / Vector）
-- adb、fastboot、分区备份与回退
 - Windows 装环境、模拟器、基础命令行
 - 照着步骤把事做成，并且会记录踩过的坑
 

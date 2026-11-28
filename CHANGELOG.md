@@ -2,6 +2,7 @@
 
 > 新的在最上面。格式：`- YYYY-MM-DD 一句话（改了哪个文件）`
 
+- 2026-11-28 移除刷机与常用工具；设备改「已有设备」并加本机 vivo V2507A；偏好新增「新任务流程」（profile/me.md、profile/tools.md、profile/preferences.md）
 - 2026-11-28 补设备现状：Vector 2.2 + Zygisk Next + InxLocker/InstallerX 已接管安装器；反问规则加"档案里已有的别再问"（profile/tools.md、profile/preferences.md）
 - 2026-11-28 改为公开仓库：任何 AI 可直接读链接（Settings → visibility）
 - 2026-11-28 上线：私有仓库 q2yz7/ai-personal-profile，占位符换成真实用户名（README.md、prompts.md）
