@@ -1,0 +1,25 @@
+# 大文件不进仓库，只留清单和 SHA256
+*.img
+*.zip
+*.7z
+*.rar
+*.exe
+*.msi
+*.apk
+*.iso
+*.flac
+*.mp3
+*.wav
+*.mkv
+*.mp4
+
+# 系统杂物
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# 可能含密钥的
+*.key
+*.pem
+.env
+secrets.json

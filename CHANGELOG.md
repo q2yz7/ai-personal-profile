@@ -1,0 +1,8 @@
+# 更新日志
+
+> 新的在最上面。格式：`- YYYY-MM-DD 一句话（改了哪个文件）`
+
+- 2026-11-28 填档案：昵称「轩」、身份学生、暂无固定项目、不使用本地编辑器（README.md、profile/me.md、profile/tools.md）
+- 2026-11-28 收缩范围：只做"个人档案"（我是谁 / 偏好 / 写作 / 工具），移除刷机笔记、项目卡和模板——那些是"我做过的事"，不是"我是谁"（全仓库）
+- 2026-11-28 瘦身：AGENTS.md 改成"默认不读、按需读"，详细规则移到 docs/repo-rules.md（AGENTS.md、docs/repo-rules.md）
+- 2026-11-28 建档（README.md、AGENTS.md、profile/）
