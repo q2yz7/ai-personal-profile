@@ -29,7 +29,7 @@
 
 ```
 读这个仓库 README 的「30 秒版」和 AGENTS.md 的硬约束，按里面的偏好回答我：
-https://github.com/你的用户名/ai-personal-profile
+https://github.com/q2yz7/ai-personal-profile
 ```
 
 - 只要我按风格写东西：让它看 `profile/writing.md`，别的不用读

@@ -6,7 +6,7 @@
 
 ```
 读这个仓库 README 的「30 秒版」和 AGENTS.md 的硬约束，按里面的偏好回答我：
-https://github.com/你的用户名/ai-personal-profile
+https://github.com/q2yz7/ai-personal-profile
 ```
 
 约 500 token，够 80% 的场合。
@@ -14,7 +14,7 @@ https://github.com/你的用户名/ai-personal-profile
 ## 2. 要它写得像我
 
 ```
-先读 https://github.com/你的用户名/ai-personal-profile 的 profile/writing.md，
+先读 https://github.com/q2yz7/ai-personal-profile 的 profile/writing.md，
 按那个风格帮我写：<要写什么>
 ```
 
@@ -28,7 +28,7 @@ https://github.com/你的用户名/ai-personal-profile
 ## 4. 让它更新档案（它只能聊、不能改文件时）
 
 ```
-根据我们刚才聊的，更新 https://github.com/你的用户名/ai-personal-profile 的
+根据我们刚才聊的，更新 https://github.com/q2yz7/ai-personal-profile 的
 profile/preferences.md：把"<新发现的偏好>"加进「我要的」那张表。
 
 只改这一处，输出**完整文件内容**，第一行写路径，最后给一条 commit 信息。
@@ -37,7 +37,7 @@ profile/preferences.md：把"<新发现的偏好>"加进「我要的」那张表
 ## 5. 让它自检档案有没有过期
 
 ```
-读 https://github.com/你的用户名/ai-personal-profile，
+读 https://github.com/q2yz7/ai-personal-profile，
 找出跟现在对不上的地方（过期的设备、已经不做的事、自相矛盾的偏好），
 列成清单，每条一句修改建议，先别改。
 ```
