@@ -11,13 +11,22 @@
 | 觉得 AI 写的字不像我 | `profile/writing.md` |
 | 想加一页新内容 | 新建 `profile/<小写连字符>.md`，并在 `README.md` 索引和 `AGENTS.md` 里各加一行 |
 
-## 二、怎么交付
+## 二、写权限
 
 | 你的处境 | 做法 |
 |---|---|
-| 能读写仓库（本地 clone / 有 GitHub 工具） | 直接改文件，只改相关条目 |
-| 只能读（聊天里贴了链接） | 输出**完整文件内容**或 unified diff，第一行写路径和"整份替换 / 只改第 N 节" |
-| 只能聊 | 给一段他自己贴进网页编辑器的文本 |
+| 已经有写权限（用户给了 token，或本机已登录 gh） | 直接改文件并提交，只改相关条目；commit message 按第四节；推完回一句"已提交 `<commit 链接>`" |
+| 只有读权限 | 先问用户要不要给写权限；不给就输出**整份文件内容**或 unified diff，第一行写路径和"整份替换 / 只改第 N 节" |
+| 只能聊天 | 给一段他自己贴进网页编辑器的文本 |
+
+要写权限时，按这个流程向用户要（不要自己猜 token）：
+
+1. 让用户打开 `https://github.com/settings/personal-access-tokens`
+2. 新建 fine-grained token：Resource owner 选 `q2yz7`；Repository access 只选 `ai-personal-profile`；Permissions → Contents = **Read and write**；Expiration 选 **7 days**
+3. 用户把 token 发给你，只在本次会话里用
+4. 改完、推完，提醒用户去同一页 Revoke
+
+⚠ token 只能放在内存或临时文件里：**不写进仓库、不写进 commit message、不打印进日志、不写进 issue**。
 
 ## 三、写作规则
 

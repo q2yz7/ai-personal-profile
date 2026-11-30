@@ -2,6 +2,7 @@
 
 > 新的在最上面。格式：`- YYYY-MM-DD 一句话（改了哪个文件）`
 
+- 2026-11-30 修规则冲突：先问清再动手写进 AGENTS.md 与 README 30 秒版，统一偏好页措辞；设备去掉「本机」并注明不是你的运行环境；新增写权限流程（AGENTS.md、README.md、profile/preferences.md、profile/me.md、profile/tools.md、docs/repo-rules.md）
 - 2026-11-28 移除刷机与常用工具；设备改「已有设备」并加本机 vivo V2507A；偏好新增「新任务流程」（profile/me.md、profile/tools.md、profile/preferences.md）
 - 2026-11-28 补设备现状：Vector 2.2 + Zygisk Next + InxLocker/InstallerX 已接管安装器；反问规则加"档案里已有的别再问"（profile/tools.md、profile/preferences.md）
 - 2026-11-28 改为公开仓库：任何 AI 可直接读链接（Settings → visibility）
