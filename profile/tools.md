@@ -10,7 +10,9 @@
 |---|---|
 | Windows 电脑 | Windows 10/11 |
 | 华为 MatePad 11 (2021) DBY-W09 | HarmonyOS 4.2 + Magisk 27.0（已 root）；Vector 2.2 + Zygisk Next 1.5.3；InxLocker 1.6 + InstallerX 接管系统安装器 |
-| vivo V2507A（Android 手机） | Android 16（SDK 36） |
+| vivo V2507A（Android 手机） | Android 16（SDK 36），装甲壳虫 ADB 助手 |
+| OPPO Watch 2 42mm | Android 8.1（API 27），方屏 372×430，USB 走充电底座 |
+| TicWatch Pro 3 | Wear OS 3，圆屏 454×454 |
 
 ## 我的环境特点
 

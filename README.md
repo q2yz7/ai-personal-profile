@@ -8,8 +8,8 @@
 |---|---|
 | 昵称 | 轩 |
 | 身份 | 学生 |
-| 在做的事 | 暂无固定项目；平时随手折腾 Android 和 AI 工具 |
-| 设备 | Windows 电脑；华为 MatePad 11 (HarmonyOS 4.2)；vivo V2507A 手机 (Android 16)。⚠ 这是他的设备清单，不是你正在跑的机器 |
+| 在做的事 | 用 AI（vibe coding）做一款手表 DSH 客户端；平时折腾 Android 与 AI 工具 |
+| 设备 | Windows 电脑；华为 MatePad 11 (HarmonyOS 4.2)；vivo V2507A 手机 (Android 16)；OPPO Watch 2 42mm (Android 8.1/API 27)；TicWatch Pro 3 (Wear OS)。⚠ 这是他的设备清单，不是你正在跑的机器 |
 | 回答偏好 | 先结论；短；能列表就不写段落；版本号写全；不确定就说"待确认" |
 | 开工前 | **新目标先问清，能复述目标才算懂；先回方案，等他说"确认"再动手** |
 | 别做的事 | 长篇铺垫、没问清就动手、说"最新版"、拿他早就知道的常识凑字数 |
