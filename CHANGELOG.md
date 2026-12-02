@@ -2,6 +2,7 @@
 
 > 新的在最上面。格式：`- YYYY-MM-DD 一句话（改了哪个文件）`
 
+- 2026-12-03 合作档案定稿：加「核心思考与协作规则（最高指导原则）」10 条与降维沟通说明；正文沿用直白版（README.md、README.draft.md 删除）
 - 2026-12-03 重写合作档案首页：换成大白话、加「跟我干活是什么样」与三个例子；硬规则未动（README.md）
 - 2026-12-03 改为「合作档案」：标题与定位调整，新增 dsh-lite 失败复盘与索引（README.md、docs/复盘-dsh-lite.md）
 - 2026-12-02 补项目与手表：新增 dsh-lite 项目、两块手表设备、vibe coding 协作规则与界面审美偏好吗（README.md、profile/me.md、profile/tools.md、profile/preferences.md）
