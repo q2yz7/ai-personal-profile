@@ -2,6 +2,7 @@
 
 > 新的在最上面。格式：`- YYYY-MM-DD 一句话（改了哪个文件）`
 
+- 2026-12-03 修正设备：本人没有 PC，删除 Windows 电脑，补充「全部操作在手机/平板完成」（README.md、profile/me.md、profile/tools.md）
 - 2026-12-03 其余文件对齐 README：me.md 更新现状与边界、preferences 删重复章节、tools 补构建环境、AGENTS 索引加 README 与复盘（profile/me.md、profile/preferences.md、profile/tools.md、AGENTS.md）
 - 2026-12-03 README 定稿：工作准则 10 条 + 协作方式 + 表述习惯 + 交付标准 + 行为红线（与 AGENTS.md 分层）+ 项目复盘摘要（README.md）
 - 2026-12-03 复盘按「工作准则」重写：根因/定义偏差/二阶影响/反方校验/接手成本/沉淀（docs/复盘-dsh-lite.md）

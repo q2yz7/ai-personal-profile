@@ -20,13 +20,12 @@
 
 | 设备 | 系统 |
 |---|---|
-| Windows 电脑 | Windows 10/11 |
 | 华为 MatePad 11 (2021) DBY-W09 | HarmonyOS 4.2，已 root |
-| vivo V2507A（Android 手机） | Android 16（SDK 36） |
+| vivo V2507A（Android 手机） | Android 16（SDK 36），主力设备 |
 | OPPO Watch 2 42mm（OW20W2） | ColorOS Watch，Android 8.1（API 27），372×430 方屏，0.86 GB 内存，无 root |
 | TicWatch Pro 3 | Wear OS 3，454×454 圆屏 |
 
-（完整概览见仓库根目录 README；这里只放细节。）
+（完整概览见仓库根目录 README；这里只放细节。没有 PC，开发与测试都在手机/平板上。）
 
 ## 需要 AI 帮的
 

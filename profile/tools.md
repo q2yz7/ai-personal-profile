@@ -8,7 +8,6 @@
 
 | 设备 | 系统 |
 |---|---|
-| Windows 电脑 | Windows 10/11 |
 | 华为 MatePad 11 (2021) DBY-W09 | HarmonyOS 4.2 + Magisk 27.0（已 root）；Vector 2.2 + Zygisk Next 1.5.3；InxLocker 1.6 + InstallerX 接管系统安装器 |
 | vivo V2507A（Android 手机） | Android 16（SDK 36），装甲壳虫 ADB 助手 |
 | OPPO Watch 2 42mm | Android 8.1（API 27），方屏 372×430，USB 走充电底座 |
@@ -28,5 +27,6 @@
 
 ## 我的环境特点
 
-- 不固定在一台设备上工作，所以东西要能跨设备打开
-- 没装 git 的时候也能改仓库（走 GitHub 网页）
+- **没有 PC**：所有操作在手机或平板上完成，桌面端工具（Android Studio、ADB 命令行）基本用不了
+- 组装环境、编译、改仓库都靠手机端：Termux/Ubuntu 环境、GitHub 网页或手机端 git
+- 不固定在一台设备上工作，东西要能跨设备打开
