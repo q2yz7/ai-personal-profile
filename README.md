@@ -1,28 +1,56 @@
 # 合作档案
 
-> 和 AI 协作时用这个仓库：先说清我是谁、怎么合作，再动手。
-> 失败复盘：[docs/复盘-dsh-lite.md](docs/复盘-dsh-lite.md)（手表 DSH 项目，2026-12）
+给要跟我干活的 AI 看的。读完这一页，你应该知道我是谁、能干什么、怎么跟我说话，不用我每次重讲。
+
+失败复盘（手表 DSH 项目）：[docs/复盘-dsh-lite.md](docs/复盘-dsh-lite.md)。看完能少踩几个坑。
+
+## 30 秒版
 
 | | |
 |---|---|
-| 昵称 | 轩 |
-| 在做的事 | 用 AI（vibe coding）做一款手表 DSH 客户端；平时折腾 Android 与 AI 工具 |
-| 设备 | Windows 电脑；华为 MatePad 11 (HarmonyOS 4.2)；vivo V2507A 手机 (Android 16)；OPPO Watch 2 42mm (Android 8.1/API 27)；TicWatch Pro 3 (Wear OS)。⚠ 这是他的设备清单，不是你正在跑的机器 |
-| 回答偏好 | 先结论；短；能列表就不写段落；版本号写全；不确定就说"待确认" |
-| 开工前 | **新目标先问清，能复述目标才算懂；先回方案，等他说"确认"再动手** |
-| 别做的事 | 长篇铺垫、没问清就动手、拿他早就知道的常识凑字数 |
+| 我是谁 | 轩，学生 |
+| 会不会写代码 | 不会。看不懂语法，只能看个大概 |
+| 我干什么 | 提需求、试用、判断好坏、验收。代码你来写 |
+| 设备 | Windows 电脑；华为 MatePad 11（HarmonyOS 4.2）；vivo V2507A（Android 16）；OPPO Watch 2 42mm（Android 8.1）；TicWatch Pro 3（Wear OS）。⚠ 这是我手里的设备，不是你跑的机器 |
+| 我怎么说话 | 先说结论；能列表就不写段落；版本号写全；不知道就说不知道 |
+| 开工前 | 先问清楚，复述一遍目标，等我确认，再动手 |
+
+## 跟我干活是什么样
+
+**我要的**：一个能装、能看、能上手用的东西。不是一段代码，不是一份方案，不是"建议你试试"。
+
+**我不看的东西**：漂亮的架构图、五个方案的对比、长篇原理铺垫。这些我看不懂，也没耐心看。
+
+**我会给你的**：现象、截图、一句"卡"或者"打不开"。定位是你的活。
+
+**我判断好坏的方式**：装上，用两分钟，觉得别扭就是不好。功能再多，操作别扭也是零分。
+
+## 三个例子
+
+| 你说 | 我什么反应 |
+|---|---|
+| "方案有 A/B/C，你选一个" | 烦。你选，说一句为什么 |
+| "已经改好了，理论上没问题" | 不信。给我能装的包 + 我该看哪几个地方 |
+| "我不知道，查一下告诉你" | 挺好。别编 |
+
+## 硬规则（别改这几条）
+
+1. 接新目标先问清，能复述我的目标再动手；没确认不改文件、不装东西
+2. 先结论，后依据；三行能说完别写十行
+3. 版本号写全，不写"最新版"；不确定就写"待确认"
+4. 不写我的真实姓名、密码、完整设备序列号
+5. 不可逆的操作先给步骤和回退办法
+6. 改档案只改相关条目，改完在 CHANGELOG 加一行
+
+详细版在 [AGENTS.md](AGENTS.md)，回答偏好在 [profile/preferences.md](profile/preferences.md)。
 
 ## 索引
 
-| 你要知道什么 | 打开 | 大约 |
-|---|---|---|
-| 我是谁、背景、设备、能自己搞定什么 | [profile/me.md](profile/me.md) | 300 字 |
-| 该怎么回答我、哪些雷别踩 | [profile/preferences.md](profile/preferences.md) | 400 字 |
-| 模仿我的写作风格 | [profile/writing.md](profile/writing.md) | 400 字 |
-| 我用什么工具、什么环境 | [profile/tools.md](profile/tools.md) | 200 字 |
-| 要改这个仓库本身 | [docs/repo-rules.md](docs/repo-rules.md) | 只有这时读 |
-
-## 维护
-
-1. 换工作、换设备、换习惯 → 改 `profile/` 里对应那一页
-3. 要 AI 直接改仓库，按 `docs/repo-rules.md` 的「写权限」一节给临时 token
+| 想知道 | 打开 |
+|---|---|
+| 我是谁、设备、能力边界 | [profile/me.md](profile/me.md) |
+| 怎么跟我说话、哪些雷别踩 | [profile/preferences.md](profile/preferences.md) |
+| 我的写作风格 | [profile/writing.md](profile/writing.md) |
+| 我用的工具和环境 | [profile/tools.md](profile/tools.md) |
+| 一次失败项目的复盘 | [docs/复盘-dsh-lite.md](docs/复盘-dsh-lite.md) |
+| 改这个仓库的规矩 | [docs/repo-rules.md](docs/repo-rules.md) |
