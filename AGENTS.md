@@ -5,6 +5,7 @@
 | 你要干的活 | 读这些 | 代价 |
 |---|---|---|
 | 写代码、查资料、处理文件（跟"他是谁"无关） | **不读** | 0 |
+| 第一次合作、想知道怎么配合 | 根目录 [README.md](README.md)（工作准则、协作方式、交付标准） | 约 90 行 |
 | 要知道他在做什么、有什么设备 | [profile/me.md](profile/me.md) | 约 300 字 |
 | 要按他的口味回答 | [profile/preferences.md](profile/preferences.md) | 约 400 字 |
 | 要他写的字像他写的 | [profile/writing.md](profile/writing.md) | 约 400 字 |
@@ -21,7 +22,9 @@
 
 ## 东西在哪
 
+- 工作准则 / 协作方式 / 交付标准：`README.md`
 - 身份 / 设备 / 边界：`profile/me.md`
+- 一次项目的失败复盘：`docs/复盘-dsh-lite.md`
 - 回答偏好与雷区：`profile/preferences.md`
 - 写作风格：`profile/writing.md`
 - 工具环境：`profile/tools.md`

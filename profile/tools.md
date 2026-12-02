@@ -14,6 +14,18 @@
 | OPPO Watch 2 42mm | Android 8.1（API 27），方屏 372×430，USB 走充电底座 |
 | TicWatch Pro 3 | Wear OS 3，圆屏 454×454 |
 
+## 上次项目的构建环境（可复用）
+
+| 项 | 内容 |
+|---|---|
+| 代码位置 | `/root/dsh-watch-lite`（Kotlin + Compose） |
+| SDK | `/root/android-sdk`，platform 34 + build-tools 34.0.0 |
+| Gradle | `/root/gradle-8.9/bin/gradle` |
+| aapt2 | 只有 x86_64 版，经 `/root/aapt2` 包装脚本用 qemu 转译；`gradle.properties` 里 `android.aapt2FromMavenOverride=/root/aapt2` |
+| debug 构建 | `pkill -9 -f GradleDaemon` 后 `:app:assembleDebug --no-daemon -Dorg.gradle.jvmargs=-Xmx900m`（约 2 分钟） |
+| release 构建 | `:app:assembleRelease -x lintVitalRelease --no-daemon --max-workers=1 -Dorg.gradle.jvmargs=-Xmx850m`（8–16 分钟，R8 吃内存） |
+| 产物 | `app/build/outputs/apk/release/app-release.apk`，复制到 `/sdcard/Download/DSH-Go/` |
+
 ## 我的环境特点
 
 - 不固定在一台设备上工作，所以东西要能跨设备打开

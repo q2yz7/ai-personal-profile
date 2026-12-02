@@ -2,6 +2,7 @@
 
 > 新的在最上面。格式：`- YYYY-MM-DD 一句话（改了哪个文件）`
 
+- 2026-12-03 其余文件对齐 README：me.md 更新现状与边界、preferences 删重复章节、tools 补构建环境、AGENTS 索引加 README 与复盘（profile/me.md、profile/preferences.md、profile/tools.md、AGENTS.md）
 - 2026-12-03 README 定稿：工作准则 10 条 + 协作方式 + 表述习惯 + 交付标准 + 行为红线（与 AGENTS.md 分层）+ 项目复盘摘要（README.md）
 - 2026-12-03 复盘按「工作准则」重写：根因/定义偏差/二阶影响/反方校验/接手成本/沉淀（docs/复盘-dsh-lite.md）
 - 2026-12-03 合作档案定稿：加「核心思考与协作规则（最高指导原则）」10 条与降维沟通说明；正文沿用直白版（README.md、README.draft.md 删除）
