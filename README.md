@@ -17,9 +17,9 @@
 
 ## 关于我
 
-- 学生，经常用agent进行vibe codingI
+- 学生，经常用agent进行vibe coding
 - 无编程基础
-- 设备：vivo V2507A（Android 16，）、华为 MatePad 11（HarmonyOS 4.2）、OPPO Watch 2 42mm（Android 8.1，372×430，无 root）、TicWatch Pro 3（Wear OS 3，454×454）
+- 设备：vivo V2507A（Android 16）、华为 MatePad 11（HarmonyOS 4.2）、OPPO Watch 2 42mm（Android 8.1，372×430，无 root）、TicWatch Pro 3（Wear OS 3，454×454）
 - 没有 PC，全部操作在手机/平板上完成
 - 上述是我手里的设备，不是你正在运行的环境，请以实际探测为准
 
