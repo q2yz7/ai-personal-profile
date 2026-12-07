@@ -2,6 +2,7 @@
 
 > 新的在最上面。格式：`- YYYY-MM-DD 一句话（改了哪个文件）`
 
+- 2026-12-08 新增「怎么跟我干活」七条：你看着办=提一版给我评、标明推荐、一次一事、别让我当测试员、简洁以看懂为前提、何时可以不问（profile/how-to-work.md）
 - 2026-12-08 删除昵称（profile/me.md）
 - 2026-12-03 tools.md 新增「手机端开发环境（实测）」：Termux/Ubuntu、SDK、aapt2 qemu、Gradle、构建与侧载步骤（profile/tools.md）
 - 2026-12-03 修正设备：本人没有 PC，删除 Windows 电脑，补充「全部操作在手机/平板完成」（README.md、profile/me.md、profile/tools.md）
