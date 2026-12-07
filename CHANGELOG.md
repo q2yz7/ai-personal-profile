@@ -2,6 +2,7 @@
 
 > 新的在最上面。格式：`- YYYY-MM-DD 一句话（改了哪个文件）`
 
+- 2026-12-08 整仓去冲突：README 协作方式改为指向 how-to-work、第 2 条改「1 个推荐」、7/9/10 加适用范围、补文件索引；preferences 去掉「硬性·优先级最高」并补「看懂优先」和「不舒服」释义；me 边界改为「验收准但不爱当测试员」；writing 补「简洁的前提是看得懂」（README.md、profile/preferences.md、profile/me.md、profile/writing.md）
 - 2026-12-08 新增「怎么跟我干活」七条：你看着办=提一版给我评、标明推荐、一次一事、别让我当测试员、简洁以看懂为前提、何时可以不问（profile/how-to-work.md）
 - 2026-12-08 删除昵称（profile/me.md）
 - 2026-12-03 tools.md 新增「手机端开发环境（实测）」：Termux/Ubuntu、SDK、aapt2 qemu、Gradle、构建与侧载步骤（profile/tools.md）
