@@ -47,6 +47,7 @@
 | 想知道 | 看哪 |
 |---|---|
 | 怎么跟我协作、什么时候该问 | `profile/how-to-work.md` |
+| 怎么动手：目录、删除、进度、错误沉淀 | `profile/workspace-rules.md` |
 | 我怎么说话、要什么格式 | `profile/preferences.md` |
 | 我是谁、有哪些设备 | `profile/me.md` |
 | 代我写东西的口吻 | `profile/writing.md` |
