@@ -2,6 +2,7 @@
 
 > 新的在最上面。格式：`- YYYY-MM-DD 一句话（改了哪个文件）`
 
+- 2026-12-09 干活规程改为按本机实测重写：瓶颈是内存（可用 1.7 G、swap 已用 2.6 G）不是磁盘；列四个丢了要重装的资产（SDK、aapt2 qemu 方案、Gradle、debug.keystore）；固定构建参数与耗时；/sdcard 为唯一对外出口；手表无 root 说明（profile/workspace-rules.md）
 - 2026-12-09 新增「干活规程」：目录分家、删除先看再删（移回收站）、磁盘 80% 红线、进度条与 STATE.md、错误沉淀；README 索引补一条（profile/workspace-rules.md、README.md）
 - 2026-12-08 整仓去冲突：README 协作方式改为指向 how-to-work、第 2 条改「1 个推荐」、7/9/10 加适用范围、补文件索引；preferences 去掉「硬性·优先级最高」并补「看懂优先」和「不舒服」释义；me 边界改为「验收准但不爱当测试员」；writing 补「简洁的前提是看得懂」（README.md、profile/preferences.md、profile/me.md、profile/writing.md）
 - 2026-12-08 新增「怎么跟我干活」七条：你看着办=提一版给我评、标明推荐、一次一事、别让我当测试员、简洁以看懂为前提、何时可以不问（profile/how-to-work.md）
